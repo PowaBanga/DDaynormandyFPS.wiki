@@ -8,7 +8,7 @@ Spam the web:
 The players need to know that there is some guys who play this game. The best way to do that, is to spam the web.
  - This is a really great work to promove the game, If you spam the web it will have more links about the game and google will find them. This work should never be stopped because google love new links. So for that, 
  - you can make youtube or dailymotion videos, screenshots, or simply send links about dday anywhere on the web. It a too great work for that only some people do it, the game need that you do it too.
- - You can send money on the facebook page to promove publication, for that some thousand peoples see it.
+ - You can send money on the facebook page to promove publications or the game, for that some thousand peoples can see it.
 
 
 Make tutorials on ddaydev, this wiki, or on youtube
