@@ -34,6 +34,7 @@ Make a map:
 --------------
 [fixme] Tutorial needed
  - You can make a map with quark or gtkradiant and share it on the ![maps project](https://github.com/PowaBanga/DDaynormandymaps)
+(there is not very much map in capture mode for exemple)
 
 Play with your friends
 ----------------
