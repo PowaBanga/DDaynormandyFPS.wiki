@@ -5,9 +5,10 @@ Simply by sharing the game
 
 Spam the web:
 -----------
- - This is a really great work to promove the game, If you spam the web it will have more links about the game and google will find them. This work should never be stopped because google love new links. So for that, you can make videos, screenshots, or simply send links about dday anywhere on the web
+ - This is a really great work to promove the game, If you spam the web it will have more links about the game and google will find them. This work should never be stopped because google love new links. So for that, you can make youtube or dailymotion videos, screenshots, or simply send links about dday anywhere on the web. It a too great work for that only some people do it, you have to do it too.
 
-Make video or tutorials on youtube
+
+Make tutorials on ddaydev, this wiki, or on youtube
 --------------------------
 The players need to now that there is some guys who play this game. Create vidéos is an exxcellent way for that (spam the web too)
  - simplescreenrecorder on linux and fraps on windows to capture
@@ -38,11 +39,12 @@ Make a map:
 
 Play with your friends
 ----------------
- - Say simply to your friends "Can I install a game on your computer ? For play with me." without forcely him or speak more about the game
+ - Say simply to your friends "Can I install a game on your computer ? For play with me now." without forcely him or speak more about the game. If he ask some question, be modest, and say "it's just a little game there not very much players, but it's fun to play with anybody"
 
 Never lie for make the game seller
 -------------------
- - If you publish a screenshot, please, do a screen from the last release, because if you publish screen from last devellopement game whith high graphics, this make a "wow effect" in the players, but when they see really what is the last release, they think that you lie, same if it is not really true.
+ - If you publish a screenshot, please, do a screen from the last release, because if you publish screen from last devellopement game whith high graphics, this make a "wow effect" in the players, but when they see really what is the last release, they think that you lie, same if it is not really true. It is best to be modest by saying "it's just a litle game with no ambitions, and the wow effect will come by opening the game.
+ - Or the "yes" when somebody ask if there is some players who play this game. You do not lie if you say that, but the real question that he ask was "there is player connected all the time ingame ?" Your can answer that "there is not very much player, but there is at some hours" this is a good answer for this question
 
 Coding
 ---------
