@@ -5,12 +5,13 @@ Simply by sharing the game
 
 Spam the web:
 -----------
- - This is a really great work to promove the game, If you spam the web it will have more links about the game and google will find them. This work should never be stopped because google love new links. So for that, you can make youtube or dailymotion videos, screenshots, or simply send links about dday anywhere on the web. It a too great work for that only some people do it, the game need that you do it too.
+The players need to know that there is some guys who play this game. The best way to do that, is to spam the web.
+ - This is a really great work to promove the game, If you spam the web it will have more links about the game and google will find them. This work should never be stopped because google love new links. So for that, 
+ - you can make youtube or dailymotion videos, screenshots, or simply send links about dday anywhere on the web. It a too great work for that only some people do it, the game need that you do it too.
 
 
 Make tutorials on ddaydev, this wiki, or on youtube
 --------------------------
-The players need to now that there is some guys who play this game. Create vidéos is an exxcellent way for that (spam the web too)
  - simplescreenrecorder on linux and fraps on windows to capture
  - ![Shotcut](http://shotcut.org/) is a good software to edit video
 
