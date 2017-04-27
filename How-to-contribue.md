@@ -45,7 +45,7 @@ Play with your friends
 Never lie for make the game seller
 -------------------
  - If you publish a screenshot, please, do a screen from the last release, because if you publish screen from last devellopement game whith high graphics, this make a "wow effect" in the players, but when they see really what is the last release, they think that you lie, same if it is not really true. It is best to be modest by saying "it's just a litle game with no ambitions, and the wow effect will come by opening the game.
- - Or the "yes" when somebody ask if there is some players who play this game. You do not lie if you say that, but the real question that he ask was "there is player connected all the time ingame ?" Your can answer that "there is not very much player, but there is at some hours" this is a good answer for this question
+ - Or say "yes" when somebody ask if there is some players who play this game. You do not lie if you say that, but the real question that he ask was "there is player connected all the time ingame ?" Your can answer that "there is not very much player, but there is at some hours" this is a good answer for this question
 
 Coding
 ---------
