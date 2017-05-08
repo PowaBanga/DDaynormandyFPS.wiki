@@ -29,7 +29,8 @@ Now restart the map without forgot to set bots
 set alliedlevel 4
 set axislevel 4
 set maxclient 8
-gamemap gold```
+gamemap gold
+```
 
 [Youtube video](https://www.youtube.com/watch?v=fz1jIlCtmdU)
 [More information here](http://www.ddaydev.com/forum/viewtopic.php?f=2&t=7280)
