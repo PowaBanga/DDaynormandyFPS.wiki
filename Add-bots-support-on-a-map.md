@@ -25,7 +25,8 @@ Open console (`DEL` or `~`)
 
 Now restart the map without forgot to set bots
 
-```set bot 1
+```
+set bot 1
 set alliedlevel 4
 set axislevel 4
 set maxclient 8
