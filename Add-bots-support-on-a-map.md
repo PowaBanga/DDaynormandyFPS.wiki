@@ -12,13 +12,17 @@ Start a map
 
 `map gold`
 
-Open console (`DEL` or `~`)
+Open console (`DEL` or `~`) and writte:
 
 `sv makenodes` delete .nav file to create a new.
 
-`sv editnodes` edit .nav file for make a way where the bot will navigate on the map.
+`sv editnodes` this will edit .nav file for make a way where the bot will navigate on the map.
+
+Walk in the map, and your way will automatically write.
 
 `sv campspot` edit .cmp file for make a spot, where the bot will camp on the map.
+
+Go to a place where you want that the bot camp. Chose your position (down, crouch, stand and direction to look) and just write it in console to save it.
 
 
 `sv savenodes` Save all your modifications.
