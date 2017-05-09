@@ -30,7 +30,7 @@ _Go to a place where you want that the bot camp. Chose your position (down, crou
 Now restart the map without forgot to set bots
 
 ```
-set bot 1
+set bots 1
 set alliedlevel 4
 set axislevel 4
 set maxclient 8
