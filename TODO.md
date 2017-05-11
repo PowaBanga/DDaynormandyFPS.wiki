@@ -1,16 +1,16 @@
 
- * Create Highres texture project on github
+ - Create Highres texture project on github
    - Add in all highres texture who exist today
    - Complete it for replace all low texture of the game
 
- * Create MD3 models project on github
+ - Create MD3 models project on github
    - create MD3 models
 
- * Add Q2Admin in compilation
- * Create an or make anticheat compatible linux
+ - Add Q2Admin in compilation
+ - Create an or make anticheat compatible linux
    - Add it in compilation
- * Create new home page (can be done on github)
- * Make EGL compilable for linux
+ - Create new home page (can be done on github)
+ - Make EGL compilable for linux
    - Modify it for dday
    - Add it in dday compil
 
