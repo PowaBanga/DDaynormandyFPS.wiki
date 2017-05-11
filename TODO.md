@@ -15,7 +15,7 @@
    - Add it in dday compil
 
  - Complete wiki
-   - What are the commands of the game (for console)
+  - What are the commands of the game (for console)
    - Add tutorials
      - How to create map
      - How to create models
