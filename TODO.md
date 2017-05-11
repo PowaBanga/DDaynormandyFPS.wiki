@@ -14,7 +14,7 @@
    - Modify it for dday
    - Add it in dday compil
 
- * Complete wiki
+ - Complete wiki
    - What are the commands of the game (for console)
    - Add tutorials
      - How to create map
