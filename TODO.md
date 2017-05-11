@@ -15,6 +15,7 @@
    - Add it in dday compil
 
  * Complete wiki
+   - What are the commands of the game (for console)
    - Add tutorials
      - How to create map
      - How to create models
@@ -23,4 +24,3 @@
      - How to edit .wall files
      - How to edit .pcx file
      - How to create pak files
-     - What are the commands of the game (for console)
