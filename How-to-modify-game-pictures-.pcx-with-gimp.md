@@ -13,6 +13,7 @@ Clic on the top right buton -> `Palette menu` -> `import palette`
 How to save your picture:
 -------------------------
 After modify or create your picture,
+
 `Image` -> `Mode` -> `Indexed color` -> `Use personalised palette` -> `Choose quake2.pal -> Convert`
 
 `Colors` -> `Maps` -> `Define palette` -> `Palette`...
