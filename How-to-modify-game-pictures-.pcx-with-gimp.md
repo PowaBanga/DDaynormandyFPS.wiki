@@ -18,3 +18,5 @@ After modify or create your picture,
 `Colors` -> `Maps` -> `Define palette` -> `Palette`...
 
 Select quake2.pal -> `Valid`
+
+[Find this doc in french](http://ddaynormandy.keumforum.com/Palette-quake-2-h22.htm)
