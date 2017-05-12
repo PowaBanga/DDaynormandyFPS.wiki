@@ -1,4 +1,5 @@
 First, you have to know, that now we can use .tga, .jpg, or .png file and Doubling their dimensions
+
 About .pcx files:
 ==================
 Download q2palette:
