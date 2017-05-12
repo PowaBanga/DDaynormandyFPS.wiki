@@ -10,4 +10,5 @@ Open the console and type:
 `set axislevel X` Set how much bots maximum are axis team
 
 
+
 `set skill X` Set the level of bots `0` easy, `1` medium, `2` hard, `3` nightmare
