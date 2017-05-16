@@ -14,6 +14,8 @@
    - [ ] Modify it for dday
    - [ ] Add it in dday compil
  - [ ] Compil the game correctly for windows
+   - [ ] 32 bits
+   - [ ] 64 bits
 
  - [ ] Write a script for create easily a release for all linux architechture & windows
  - [ ] Make the makefiles for MacOs (already done for q2pro https://github.com/AndreyNazarov/q2pro/network)
