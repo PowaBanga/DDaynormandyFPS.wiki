@@ -16,6 +16,7 @@
  - [ ] Compil the game correctly for windows
    - [ ] x84
    - [ ] x84_64
+     - [ ] Create windows installer .exe
 
  - [ ] Write a script for create easily a release for all linux architechture & windows
  - [ ] Make the makefiles for MacOs (already done for q2pro https://github.com/AndreyNazarov/q2pro/network)
